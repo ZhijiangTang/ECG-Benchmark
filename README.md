@@ -86,6 +86,10 @@ These tasks provide a comprehensive framework for evaluation, and the following 
 | Generation     | **SST** [[📕Paper]](https://physionet.org/content/senssmarttech/1.0.0/)                     | PCG          | 6760     | 338       | 9       | 1000Hz    |
 
 
+### Brothers link     
+*   [[💼 ECG-Benchmark]](https://github.com/ZhijiangTang/ECG-Benchmark)
+*   [[🤖 ECG-Agent]](https://github.com/ZhijiangTang/ECG-Agent)
+*   [[📖 A Comprehensive Benchmark for Electrocardiogram Time-Series]](https://arxiv.org/abs/2507.14206)
 
 ### Citation
 If you find this repo helpful, please cite our paper. 
